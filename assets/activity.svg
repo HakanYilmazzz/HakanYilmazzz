@@ -18,13 +18,13 @@
 </style>
 <rect x="1" y="1" width="998" height="496" rx="20" fill="#0b1026" stroke="url(#bd)" stroke-width="2"/>
 <text x="28" y="44" class="hd">Latest from the workshop</text>
-<text x="972" y="44" text-anchor="end" class="hs">UPDATED NOV 29, 16:40 UTC</text>
+<text x="972" y="44" text-anchor="end" class="hs">UPDATED NOV 29, 22:57 UTC</text>
 <path d="M50 102V432" stroke="url(#ln)" stroke-width="2" class="line"/>
   <g class="row" style="animation-delay:0.15s">
     <circle cx="50" cy="102" r="16" fill="#0b1026" stroke="#22d3ee" stroke-width="2"/>
     <text x="50" y="108" text-anchor="middle" class="gl" fill="#22d3ee">↑</text>
     <text x="82" y="100" class="tt">Pushed to <tspan class="rp" fill="#22d3ee">BrighNess</tspan></text>
-    <text x="82" y="122" class="sb">fix(rust): show the normal arrow cursor over the popup instead of the busy ring</text>
+    <text x="82" y="122" class="sb">docs: link the last Python version by commit instead of a tag</text>
     <text x="972" y="100" text-anchor="end" class="tm">2d ago</text>
   </g>
   <g class="row" style="animation-delay:0.27s">
