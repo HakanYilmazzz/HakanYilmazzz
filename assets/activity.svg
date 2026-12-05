@@ -18,14 +18,14 @@
 </style>
 <rect x="1" y="1" width="998" height="496" rx="20" fill="#0b1026" stroke="url(#bd)" stroke-width="2"/>
 <text x="28" y="44" class="hd">Latest from the workshop</text>
-<text x="972" y="44" text-anchor="end" class="hs">UPDATED DEC 4, 20:13 UTC</text>
+<text x="972" y="44" text-anchor="end" class="hs">UPDATED DEC 5, 02:34 UTC</text>
 <path d="M50 102V432" stroke="url(#ln)" stroke-width="2" class="line"/>
   <g class="row" style="animation-delay:0.15s">
     <circle cx="50" cy="102" r="16" fill="#0b1026" stroke="#fbbf24" stroke-width="2"/>
     <text x="50" y="108" text-anchor="middle" class="gl" fill="#fbbf24">★</text>
     <text x="82" y="100" class="tt">Starred <tspan class="rp" fill="#fbbf24">johannes-schliephake/nextcloud-passwords-ios</tspan></text>
     <text x="82" y="122" class="sb">Starred a repository</text>
-    <text x="972" y="100" text-anchor="end" class="tm">6h ago</text>
+    <text x="972" y="100" text-anchor="end" class="tm">12h ago</text>
   </g>
   <g class="row" style="animation-delay:0.27s">
     <circle cx="50" cy="168" r="16" fill="#0b1026" stroke="#22d3ee" stroke-width="2"/>
@@ -39,27 +39,27 @@
     <text x="50" y="240" text-anchor="middle" class="gl" fill="#fbbf24">★</text>
     <text x="82" y="232" class="tt">Starred <tspan class="rp" fill="#fbbf24">TriliumNext/Trilium</tspan></text>
     <text x="82" y="254" class="sb">Starred a repository</text>
-    <text x="972" y="232" text-anchor="end" class="tm">9h ago</text>
+    <text x="972" y="232" text-anchor="end" class="tm">15h ago</text>
   </g>
   <g class="row" style="animation-delay:0.51s">
     <circle cx="50" cy="300" r="16" fill="#0b1026" stroke="#fbbf24" stroke-width="2"/>
     <text x="50" y="306" text-anchor="middle" class="gl" fill="#fbbf24">★</text>
     <text x="82" y="298" class="tt">Starred <tspan class="rp" fill="#fbbf24">rainmeter/rainmeter</tspan></text>
     <text x="82" y="320" class="sb">Starred a repository</text>
-    <text x="972" y="298" text-anchor="end" class="tm">10h ago</text>
+    <text x="972" y="298" text-anchor="end" class="tm">16h ago</text>
   </g>
   <g class="row" style="animation-delay:0.63s">
     <circle cx="50" cy="366" r="16" fill="#0b1026" stroke="#fbbf24" stroke-width="2"/>
     <text x="50" y="372" text-anchor="middle" class="gl" fill="#fbbf24">★</text>
     <text x="82" y="364" class="tt">Starred <tspan class="rp" fill="#fbbf24">WeblateOrg/website</tspan></text>
     <text x="82" y="386" class="sb">Starred a repository</text>
-    <text x="972" y="364" text-anchor="end" class="tm">10h ago</text>
+    <text x="972" y="364" text-anchor="end" class="tm">16h ago</text>
   </g>
   <g class="row" style="animation-delay:0.75s">
     <circle cx="50" cy="432" r="16" fill="#0b1026" stroke="#fbbf24" stroke-width="2"/>
     <text x="50" y="438" text-anchor="middle" class="gl" fill="#fbbf24">★</text>
     <text x="82" y="430" class="tt">Starred <tspan class="rp" fill="#fbbf24">krille-chan/fluffychat</tspan></text>
     <text x="82" y="452" class="sb">Starred a repository</text>
-    <text x="972" y="430" text-anchor="end" class="tm">10h ago</text>
+    <text x="972" y="430" text-anchor="end" class="tm">16h ago</text>
   </g>
 </svg>
